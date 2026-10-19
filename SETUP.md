@@ -12,3 +12,6 @@
 - You need STM32CubeProgrammer downloaded and its bin folder in your PATH environment
 - You need to add the contents of `STM32CubeProgrammer/Drivers/rules` to your `/etc/udev/rules.d/`
   - Run `sudo udevadm control --reload-rules` and `sudo udevadm trigger` after copying the udev rules
+
+If you want to use clion for development it is recommended that you download 
+STM32CubeMX and STM32CubeCLI
