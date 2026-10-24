@@ -1,6 +1,9 @@
+
 #include <stdio.h>
 #include <zephyr/kernel.h>
+
 #include <zephyr/drivers/gpio.h>
+#include <zephyr/drivers/sensor.h>
 
 #define SLEEP_TIME_MS 1000
 
@@ -30,7 +33,7 @@ int main() {
         }
 
         led_state = !led_state;
-        printf("LED State is: %s\n", led_state ? "ON" : "OFF");
+        printk("LED State is: %s\n", led_state ? "ON" : "OFF");
         k_msleep(SLEEP_TIME_MS);
     }
 

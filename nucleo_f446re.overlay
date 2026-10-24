@@ -1,3 +1,13 @@
 / {
 
 };
+
+&i2c1 {
+	// Set 0 to REG value
+	l3gd20: gyroscope@0 {
+		compatible = "st,l3gd20";
+
+		// Set this to the I2C Address
+		reg = <0>;
+	};
+};

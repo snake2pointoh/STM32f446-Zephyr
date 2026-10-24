@@ -15,3 +15,11 @@
 
 If you want to use clion for development it is recommended that you download 
 STM32CubeMX and STM32CubeCLI
+
+## IDE Specific Steps
+
+### CLion - (Recommended)
+
+#### Debugger setup
+Clion supports stm's STLink which will make it easier to debug your code on hardware.
+To configure the STLink debug server in CLion
