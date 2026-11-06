@@ -1,7 +1,6 @@
 / {
 
 	aliases {
-//		gyro0=&l3gd20;
 		bme280=&bme280;
 	};
 
@@ -10,15 +9,6 @@
 &i2c1 {
 	clock-frequency = <I2C_BITRATE_FAST>;
 	status = "okay";
-
-//	// Set 0 to REG value
-//	l3gd20: l3gd20@6a {
-//		compatible = "st,l3gd20";
-//
-//		// Set this to the I2C Address
-//		reg = <0x6a>;
-//		status = "okay";
-//	};
 
 	bme280: bme280@77 {
 		compatible = "bosch,bme280";
